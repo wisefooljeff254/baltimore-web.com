@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Baltimore Cyber Cafe</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Times New Roman", Times, serif;
+    }
+
+    /* Header styling */
+    .site-header {
+      background-color: #444; /* Grey background */
+      padding: 10px 20px;
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    /* Logo area */
+    .brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      color: white;
+    }
+
+    .brand .logo {
+      height: 50px;          /* Logo size */
+      width: 50px;
+      object-fit: cover;
+      border-radius: 50%;    /* Round logo */
+      margin-right: 10px;
+      border: 2px solid white;
+    }
+
+    .brand-text {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* Navigation styling */
+    .main-nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 18px;
+      transition: color 0.3s ease;
+    }
+
+    .main-nav a:hover {
+      color: #ffcc00; /* Highlight on hover */
+    }
+  </style>
+</head>
+<body>
+  <!-- ✅ Full Header -->
+  <header class="site-header">
+    <div class="header-inner">
+
+      <!-- Logo + Text -->
+      <a href="#" class="brand">
+        <img 
+          src="https://media-mba2-1.cdn.whatsapp.net/v/t61.24694-24/362965524_1029696714692726_3480158691530536933_n.jpg?ccb=11-4&oh=01_Q5Aa2QFtQ0v5mFyQFKxdqRS_wie_OqS-vEYQ0tyx4XaJ0YWljw&oe=68BC519F&_nc_sid=5e03e0&_nc_cat=111" 
+          alt="Baltimore Cyber Cafe Logo" 
+          class="logo"
+        >
+        <span class="brand-text">Baltimore Cyber Cafe</span>
+      </a>
+
+      <!-- Navigation Menu -->
+      <nav class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+        <a href="#about">About</a>
+      </nav>
+
+    </div>
+  </header>
+</body>
+</html>
